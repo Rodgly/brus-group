@@ -152,12 +152,38 @@ If moving off Lovable to full-code:
 
 ---
 
-## Phase 2 Considerations (not now, but architect for them)
+## Phase 2 — AI Layer (after weeks of daily use)
 
+Do not build until the core app is stable and Rod is using it every day. The AI needs real usage data to be useful.
+
+- **Claude API — smart capture classification:** After voice or text capture, Claude suggests Signal/Noise/Idea based on Rod's historical patterns. User always confirms — no silent overrides.
+- **Claude API — daily review summary:** End-of-day nudge summarises what moved, what's done, what to reconsider tomorrow.
+- **Claude API — re-prioritisation coaching:** When Rod's load shifts, Claude surfaces what to demote before he hits the wall.
+- **Photo-to-tasks:** Take a photo of a handwritten note or whiteboard. Claude transcribes it, splits it into discrete tasks, and drops them in Inbox for sorting. One tap to capture a whole page of notes.
 - **Work/personal split:** Two Brus instances (home + work) with a secure handshake to pass non-sensitive items between them. OAuth or signed JWT exchange, never shared credentials.
-- **Multi-user:** User auth already in place → just scope data by user_id.
-- **Claude API integration:** Use Claude to (a) classify captures into Signal/Noise/Idea automatically based on Rod's patterns, (b) generate the daily review summary, (c) suggest re-prioritization when capacity shifts.
+
+---
+
+## Phase 3 — Integrations (after sharing with others)
+
+Only build integrations Rod actually lives in. Start with one, not five.
+
+- **WhatsApp or Slack (pick one):** Forward a message to Brus → it lands in Inbox. Claude extracts the actionable part if needed.
+- **Gmail / Outlook:** Flag an email → it lands in Inbox with sender and subject as context.
+- **MCP server:** Expose Brus task data via Model Context Protocol so Claude (and other AI tools) can read and write tasks directly without custom API work.
 - **Sharing:** Once auth is in, shareable links for specific boards — but default private.
+- **Multi-user:** User auth already in place → just scope data by user_id.
+
+---
+
+## Parked Ideas (log, don't build)
+
+Ideas worth remembering but not worth building until Phase 2/3 is proven:
+
+- Wake word "Hey Brus" via AirPods for fully hands-free capture
+- Apple Watch complication showing today's three Signals
+- Calendar integration — surface deadline conflicts against Signal slots
+- Weekly review mode — structured prompt to clear Noise and reset Signals for the week
 
 ---
 
