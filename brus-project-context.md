@@ -112,9 +112,14 @@ User sets times and messages. These live outside the task system entirely.
 
 **Prototype built on Lovable:**
 - URL: https://threesignal.lovable.app
-- Project: `1bcfb96e-22af-4162-80e4-349996c37f82`
+- Lovable project: `1bcfb96e-22af-4162-80e4-349996c37f82`
+- Codebase repo: https://github.com/Rodgly/threesignal.git
 - Has: voice capture, three Signal slots (Now/Next/After), Noise bucket, auto-demote, localStorage, warm dark theme
 - Uses Lovable Cloud for backend (built-in, no external setup)
+
+**Known bugs (to fix via Lovable prompts):**
+- [ ] Cannot move a task from Noise → Signal or Noise → Inbox (no action available)
+- [ ] Reminder management UI is not functional — trigger exists but can't add/edit/delete reminders
 
 **What's missing / to add:**
 - [ ] Rename branding from "Triage / Three Signal" to **Brus**
