@@ -79,6 +79,8 @@ Not tasks — nudges. Configurable notifications throughout the day:
 
 User sets times and messages. These live outside the task system entirely.
 
+**UI note:** Reminders should be unobtrusive — floating/subtle, never blocking the task UI. Think ambient nudge, not alert.
+
 ---
 
 ## Voice Capture Flow
@@ -118,7 +120,7 @@ User sets times and messages. These live outside the task system entirely.
 - Uses Lovable Cloud for backend (built-in, no external setup)
 
 **Known bugs (to fix via Lovable prompts):**
-- [ ] Cannot move a task from Noise → Signal or Noise → Inbox (no action available)
+- [ ] Cannot move a task from Noise → Signal or Noise → Idea once it lands in Noise (no action available)
 - [ ] Reminder management UI is not functional — trigger exists but can't add/edit/delete reminders
 
 **What's missing / to add:**
